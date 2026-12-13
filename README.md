@@ -6,7 +6,7 @@ Discover delicious recipes, explore different cuisines, sort meals by various cr
 
 ## 🌐 Live Demo
 
-**[🚀 Launch RecipeHub]()**
+**[🚀 Launch RecipeHub](https://johnyisbackk.github.io/js-recipehub/)**
 
 ## 📸 Preview
 
